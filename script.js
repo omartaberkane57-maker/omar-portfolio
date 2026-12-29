@@ -13,7 +13,10 @@ const translations = {
     skillsTitle:"مهارات عملية قابلة للتطبيق.",skillsLead:"نرتب المهارات حسب ما يحتاجه صاحب مصنع أو مطبعة أو جهة توظيف.",
     skill1Title:"Graphic Design",skill2Title:"Printing & Prepress",skill2Text:"فنون الطباعة والتبوغرافيا، تجهيز الملفات وفهم أنظمة الألوان ومتطلبات الإنتاج.",skill3Title:"Machine Operation",skill4Title:"Production",skill4Text:"متابعة خط الإنتاج، الإعدادات التشغيلية، مراقبة الجودة ومعالجة مشاكل التشغيل اليومية.",
     workKicker:"أعمال مختارة",workTitle:"دليل بصري على الخبرة.",workLead:"نختار الأعمال التي تثبت المهارة بدل عرض كل شيء.",
-    videoTitle:"الخبرة تُرى أثناء التشغيل.",videoLead:"فيديوهات قصيرة من بيئة الإنتاج. سيتم لاحقًا ربط كل مقطع بالآلة والعملية المناسبة.",
+    videoTitle:"الخبرة تُرى أثناء التشغيل.",videoLead:"فيديوهات تشغيل ومقاطع إنتاج موثقة من بيئة العمل.",
+    machineVideoTitle:"ARISTOMAT 317 — تشغيل الآلة",machineVideoText:"آلة التقطيع والحفر المستخدمة في أعمال اللافتات وإشارات الطرق.",
+    ceramicVideoTitle:"إنتاج السيراميك — خط الضغط والفرن",ceramicVideoText:"من ضغط الطين الخام إلى خروج قطع السيراميك النهائية بعد مرحلة الفرن.",
+    uvVideoTitle:"Vernisseuse UV — التشطيب والطباعة",uvVideoText:"تشغيل آلة التشطيب بالأشعة فوق البنفسجية ومتابعة جودة الإنتاج.",
     credKicker:"المؤهلات والوثائق",credTitle:"خبرة مدعومة بوثائق.",cred1Title:"Certificat de Qualification Professionnelle",cred1Text:"مصادقة على الكفاءات المكتسبة بالخبرة في الفنون والصناعات الغرافيكية — 2021.",cred2Title:"Certificat de Travail",cred2Text:"SPA Matahin Labelle — وظيفة Opérateur من 08/08/2023 إلى 24/12/2023.",cred3Title:"التكوين والشهادات",cred3Text:"الثالثة ثانوي علوم طبيعية، شهادة في فنون الطباعة والتبوغرافيا، وشهادة في الحدادة الفنية.",viewDoc:"عرض الوثيقة",privacy:"ملاحظة: عند النشر النهائي سنخفي أرقام التسجيل وتاريخ الميلاد وأي بيانات شخصية غير ضرورية من صور الوثائق.",
     langTitle:"التواصل بالعربية والفرنسية والإنجليزية.",good:"جيد جدًا",medium:"متوسط",contactKicker:"الخطوة التالية",contactTitle:"تبحث عن خبرة في التصميم أو الطباعة أو تشغيل الإنتاج؟",contactText:"هذا الموقع مخصص للتوظيف، التعاون المهني، والشراكات في مجالات الطباعة والتغليف واللافتات والإنتاج.",footer:"Design • Printing • Industrial Production"
   },
@@ -31,7 +34,10 @@ const translations = {
     skillsTitle:"Des compétences directement opérationnelles.",skillsLead:"Organisées pour répondre aux besoins d'une imprimerie, d'une usine ou d'un recruteur.",
     skill1Title:"Graphisme",skill2Title:"Impression & prépresse",skill2Text:"Arts graphiques, typographie, préparation des fichiers, colorimétrie et exigences de production.",skill3Title:"Conduite de machines",skill4Title:"Production",skill4Text:"Suivi de ligne, réglages opérationnels, contrôle qualité et résolution des problèmes courants.",
     workKicker:"Sélection de travaux",workTitle:"La preuve par l'image.",workLead:"Nous montrons les réalisations qui démontrent réellement les compétences.",
-    videoTitle:"L'expérience en mouvement.",videoLead:"Courtes vidéos issues de l'environnement de production.",
+    videoTitle:"L'expérience en mouvement.",videoLead:"Vidéos de fonctionnement et de production documentées sur le terrain.",
+    machineVideoTitle:"ARISTOMAT 317 — utilisation de la machine",machineVideoText:"Machine de découpe et de gravure utilisée pour la signalétique et les panneaux routiers.",
+    ceramicVideoTitle:"Production céramique — pressage et cuisson",ceramicVideoText:"Du pressage de la matière brute jusqu'à la sortie des pièces céramiques après cuisson.",
+    uvVideoTitle:"Vernisseuse UV — finition et impression",uvVideoText:"Utilisation de la machine de finition UV et suivi de la qualité de production.",
     credKicker:"Qualifications & documents",credTitle:"Une expérience appuyée par des documents.",cred1Title:"Certificat de Qualification Professionnelle",cred1Text:"Validation des compétences acquises par l'expérience — Arts et Industries Graphiques, 2021.",cred2Title:"Certificat de Travail",cred2Text:"SPA Matahin Labelle — Opérateur, du 08/08/2023 au 24/12/2023.",cred3Title:"Formation",cred3Text:"3e secondaire — sciences naturelles; certificat en arts graphiques et typographie; certificat en ferronnerie d'art.",viewDoc:"Voir le document",privacy:"Les informations personnelles inutiles seront masquées dans la version publique des documents.",
     langTitle:"Communication en arabe, français et anglais.",good:"Très bon",medium:"Intermédiaire",contactKicker:"Prochaine étape",contactTitle:"Vous cherchez une expérience en design, impression ou production?",contactText:"Ce site présente mon profil pour l'emploi, la collaboration professionnelle et les partenariats dans l'impression, le packaging, la signalétique et la production.",footer:"Design • Impression • Production industrielle"
   }

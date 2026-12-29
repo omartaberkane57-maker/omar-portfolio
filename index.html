@@ -71,7 +71,7 @@
       <div class="intro-text">
         <p data-i18n="profileText">لا أقدم نفسي كمصمم فقط. خبرتي العملية تشمل تصميم الأعمال، فهم متطلبات الطباعة، تشغيل آلات التشطيب، متابعة الإنتاج، ومراقبة جودة المنتج النهائي.</p>
         <div class="chips">
-          <span>Photoshop</span><span>Illustrator</span><span>CorelDRAW</span><span>Vernisseuse UV</span><span>HAROUF</span><span>Aristomat</span>
+          <span>Photoshop</span><span>Illustrator</span><span>CorelDRAW</span><span>Vernisseuse UV</span><span>HAROUF</span><span>ARISTOMAT 317</span>
         </div>
       </div>
     </section>
@@ -135,22 +135,42 @@
         <p class="muted" data-i18n="videoLead">فيديوهات قصيرة من بيئة الإنتاج — منشورة على Instagram وTikTok.</p>
       </div>
       <style>
-        .social-video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:20px}
-        .social-video-card{display:flex;align-items:center;gap:12px;padding:16px 18px;border:1px solid rgba(255,255,255,.14);border-radius:10px;background:rgba(255,255,255,.04);text-decoration:none;color:inherit;transition:background .15s ease,transform .15s ease}
-        .social-video-card:hover{background:rgba(255,255,255,.09);transform:translateY(-2px)}
-        .social-video-card .play{width:38px;height:38px;flex:0 0 38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff}
-        .social-video-card.ig .play{background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af)}
-        .social-video-card.tt .play{background:#000;border:1px solid #444}
-        .social-video-card b{display:block;font-size:14px}
-        .social-video-card small{display:block;font-size:12px;opacity:.65;margin-top:2px}
+        .motion-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+        .motion-card{overflow:hidden;border:1px solid #d5dad4;border-radius:12px;background:#fff}
+        .motion-card video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#0b1118}
+        .motion-card-copy{padding:16px 18px}
+        .motion-card-copy b{display:block;font-size:15px}
+        .motion-card-copy small{display:block;margin-top:4px;color:#667078;line-height:1.6}
+        @media(max-width:900px){.motion-grid{grid-template-columns:1fr}}
       </style>
-      <div class="social-video-grid">
-        <a class="social-video-card ig" href="https://www.instagram.com/reel/DcGitL6slFM/" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Instagram — Vernisseuse UV</b><small>الآلة الألمانية أثناء التشغيل</small></span></a>
-        <a class="social-video-card ig" href="https://www.instagram.com/p/DcGlvVcDHFj/" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Instagram — Logo OPGI</b><small>مشروع الهوية البصرية</small></span></a>
-        <a class="social-video-card ig" href="https://www.instagram.com/reel/DcGmCVQsIpc/" target="_blank" rel="noopener"><span class="play">▶</span><span><b>Instagram — Album Céramique</b><small>نماذج تصميم غرافيكي</small></span></a>
-        <a class="social-video-card tt" href="https://vt.tiktok.com/ZSVYq2vnH/" target="_blank" rel="noopener"><span class="play">♪</span><span><b>TikTok — Vernisseuse UV</b><small>الآلة الألمانية أثناء التشغيل</small></span></a>
-        <a class="social-video-card tt" href="https://vt.tiktok.com/ZSVY4DHFu/" target="_blank" rel="noopener"><span class="play">♪</span><span><b>TikTok — Logo OPGI</b><small>مشروع الهوية البصرية</small></span></a>
-        <a class="social-video-card tt" href="https://vt.tiktok.com/ZSVYQHL7a/" target="_blank" rel="noopener"><span class="play">♪</span><span><b>TikTok — Vernisseuse UV</b><small>Travail — تلوين</small></span></a>
+      <div class="motion-grid">
+        <article class="motion-card">
+          <video controls preload="metadata" playsinline>
+            <source src="machine-operation-extra.mp4" type="video/mp4">
+          </video>
+          <div class="motion-card-copy">
+            <b data-i18n="machineVideoTitle">ARISTOMAT 317 — تشغيل الآلة</b>
+            <small data-i18n="machineVideoText">آلة التقطيع والحفر المستخدمة في أعمال اللافتات وإشارات الطرق.</small>
+          </div>
+        </article>
+        <article class="motion-card">
+          <video controls preload="metadata" playsinline>
+            <source src="printing-production.mp4" type="video/mp4">
+          </video>
+          <div class="motion-card-copy">
+            <b data-i18n="ceramicVideoTitle">إنتاج السيراميك — خط الضغط والفرن</b>
+            <small data-i18n="ceramicVideoText">من ضغط الطين الخام إلى خروج قطع السيراميك النهائية بعد مرحلة الفرن.</small>
+          </div>
+        </article>
+        <article class="motion-card">
+          <video controls preload="metadata" playsinline>
+            <source src="vernisseuse-uv.mp4" type="video/mp4">
+          </video>
+          <div class="motion-card-copy">
+            <b data-i18n="uvVideoTitle">Vernisseuse UV — التشطيب والطباعة</b>
+            <small data-i18n="uvVideoText">تشغيل آلة التشطيب بالأشعة فوق البنفسجية ومتابعة جودة الإنتاج.</small>
+          </div>
+        </article>
       </div>
     </section>
 
